@@ -1,6 +1,6 @@
 {
-  "stamp": 1795973888926,
-  "pushedAt": 1795973888926,
+  "stamp": 1795996551983,
+  "pushedAt": 1795996551983,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -54,7 +54,7 @@
   ],
   "budget": {
     "iSpon": 97777,
-    "iTv": 0,
+    "iTv": 85536,
     "iPub": 0,
     "iPrize": 0,
     "iMerch": 10652,
@@ -199,42 +199,42 @@
     }
   ],
   "lastRace": {
-    "id": "1485916",
+    "id": "1485917",
     "name": "Botown",
-    "track": "sburrevoli Autodrome",
-    "laps": 72,
-    "date": "2026-11-22 18:00:00",
+    "track": "joom Autodrome",
+    "laps": 87,
+    "date": "2026-11-29 18:00:00",
     "winner": {
-      "driver": "Luis Poppmeier",
-      "time": "103:49:166"
+      "driver": "Anders Malmstrom",
+      "time": "101:08:762"
     },
     "bestLap": {
-      "driver": "Luis Poppmeier",
-      "time": "1:25:595"
+      "driver": "Anders Malmstrom",
+      "time": "1:09:025"
     },
     "classification": [
       {
         "pos": 1,
-        "driver": "Luis Poppmeier",
+        "driver": "Anders Malmstrom",
         "team": "Bronte Racing Team",
         "grid": 1,
-        "gap": "103:49:166",
+        "gap": "101:08:762",
         "pit": 1
       },
       {
         "pos": 2,
-        "driver": "Johannes Dirksdr",
+        "driver": "Luis Poppmeier",
         "team": "Bronte Racing Team",
         "grid": 2,
-        "gap": "+10.537",
-        "pit": 1
+        "gap": "+26.810",
+        "pit": 2
       },
       {
         "pos": 3,
         "driver": "Luca Matteo Valete",
         "team": "Vortex GP",
         "grid": 3,
-        "gap": "+82.757",
+        "gap": "+56.739",
         "pit": 1
       },
       {
@@ -242,51 +242,35 @@
         "driver": "Filomeno Continisio",
         "team": "Vortex GP",
         "grid": 4,
-        "gap": "+297.971",
+        "gap": "+221.831",
         "pit": 1
       },
       {
         "pos": 5,
-        "driver": "Gary Mobley",
-        "team": "kronk",
-        "grid": 9,
-        "gap": "+403.865",
+        "driver": "Cameron Youngmay",
+        "team": "Los piojos racing",
+        "grid": 7,
+        "gap": null,
         "pit": 1
       },
       {
         "pos": 6,
-        "driver": "Cosmas Vryzas",
-        "team": "sburrevoli",
-        "grid": 8,
-        "gap": "+414.566",
+        "driver": "Kwada Matlou",
+        "team": "Los piojos racing",
+        "grid": 12,
+        "gap": null,
         "pit": 1
       },
       {
         "pos": 7,
         "driver": "Dominykas altenis",
         "team": "sburrevoli",
-        "grid": 10,
+        "grid": 11,
         "gap": null,
         "pit": 1
       },
       {
         "pos": 8,
-        "driver": "Kwada Matlou",
-        "team": "Los piojos racing",
-        "grid": 12,
-        "gap": null,
-        "pit": 2
-      },
-      {
-        "pos": 9,
-        "driver": "Mladen Starcevic",
-        "team": "FX Evergreen F1 Team",
-        "grid": 7,
-        "gap": null,
-        "pit": 1
-      },
-      {
-        "pos": 10,
         "driver": "Gari Cook",
         "team": "kronk",
         "grid": 6,
@@ -294,18 +278,34 @@
         "pit": 1
       },
       {
-        "pos": 11,
+        "pos": 9,
         "driver": "Titus MacLeverty",
         "team": "FX Evergreen F1 Team",
         "grid": 5,
         "gap": null,
+        "pit": 2
+      },
+      {
+        "pos": 10,
+        "driver": "Mladen Starcevic",
+        "team": "FX Evergreen F1 Team",
+        "grid": 8,
+        "gap": null,
         "pit": 1
       },
       {
+        "pos": 11,
+        "driver": "Cosmas Vryzas",
+        "team": "sburrevoli",
+        "grid": 9,
+        "gap": null,
+        "pit": 0
+      },
+      {
         "pos": 12,
-        "driver": "Cameron Youngmay",
-        "team": "Los piojos racing",
-        "grid": 11,
+        "driver": "Gary Mobley",
+        "team": "kronk",
+        "grid": 10,
         "gap": null,
         "pit": 0
       }
@@ -313,19 +313,19 @@
     "mine": [
       {
         "pos": 1,
-        "driver": "Luis Poppmeier",
+        "driver": "Anders Malmstrom",
         "team": "Bronte Racing Team",
         "grid": 1,
-        "gap": "103:49:166",
+        "gap": "101:08:762",
         "pit": 1
       },
       {
         "pos": 2,
-        "driver": "Johannes Dirksdr",
+        "driver": "Luis Poppmeier",
         "team": "Bronte Racing Team",
         "grid": 2,
-        "gap": "+10.537",
-        "pit": 1
+        "gap": "+26.810",
+        "pit": 2
       }
     ]
   },
