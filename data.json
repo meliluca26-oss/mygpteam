@@ -1,6 +1,6 @@
 {
-  "stamp": 1796296438926,
-  "pushedAt": 1796296438926,
+  "stamp": 1796370213348,
+  "pushedAt": 1796370213348,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -57,7 +57,7 @@
     "iTv": 0,
     "iPub": 0,
     "iPrize": 0,
-    "iMerch": 0,
+    "iMerch": 3598,
     "eDrv": 10741,
     "eEng": 45000,
     "eRes": 1000,
