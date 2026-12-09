@@ -1,18 +1,18 @@
 {
-  "stamp": 1796794100989,
-  "pushedAt": 1796794100989,
+  "stamp": 1796848351576,
+  "pushedAt": 1796848351576,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
     "cash": 1845614,
-    "bank": 1498518,
+    "bank": 2398518,
     "avail": -73218
   },
   "drivers": [
     {
       "name": "Anders Malmstrom",
       "age": 24,
-      "exp": 7,
+      "exp": 8,
       "cour": 1,
       "judg": 3,
       "cool": 1,
