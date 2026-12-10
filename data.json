@@ -1,11 +1,11 @@
 {
-  "stamp": 1796848351576,
-  "pushedAt": 1796848351576,
+  "stamp": 1796894495823,
+  "pushedAt": 1796894495823,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
-    "cash": 1845614,
-    "bank": 2398518,
+    "cash": 1000514,
+    "bank": 2458481,
     "avail": -73218
   },
   "drivers": [
@@ -57,7 +57,7 @@
     "iTv": 0,
     "iPub": 0,
     "iPrize": 0,
-    "iMerch": 21698,
+    "iMerch": 0,
     "eDrv": 10741,
     "eEng": 45000,
     "eRes": 1000,
@@ -199,148 +199,187 @@
     }
   ],
   "lastRace": {
-    "id": "1485917",
-    "name": "Botown",
-    "track": "joom Autodrome",
-    "laps": 87,
+    "id": "1485397",
+    "name": "Marlboro",
+    "track": "autodromo oxan",
+    "laps": 58,
     "date": "2026-11-29 18:00:00",
     "winner": {
-      "driver": "Anders Malmstrom",
-      "time": "101:08:762"
+      "driver": "Frantiska Bartos",
+      "time": "101:46:526"
     },
     "bestLap": {
-      "driver": "Anders Malmstrom",
-      "time": "1:09:025"
+      "driver": "Frantiska Bartos",
+      "time": "1:43:950"
     },
     "classification": [
       {
         "pos": 1,
-        "driver": "Anders Malmstrom",
-        "team": "Bronte Racing Team",
+        "driver": "Frantiska Bartos",
+        "team": "Super DiGia Automobilies",
         "grid": 1,
-        "gap": "101:08:762",
-        "pit": 1
-      },
-      {
-        "pos": 2,
-        "driver": "Luis Poppmeier",
-        "team": "Bronte Racing Team",
-        "grid": 2,
-        "gap": "+26.810",
+        "gap": "101:46:526",
         "pit": 2
       },
       {
-        "pos": 3,
-        "driver": "Luca Matteo Valete",
-        "team": "Vortex GP",
+        "pos": 2,
+        "driver": "Pande Sihombing",
+        "team": "Pecam R.T.",
         "grid": 3,
-        "gap": "+56.739",
+        "gap": "+19.882",
+        "pit": 1
+      },
+      {
+        "pos": 3,
+        "driver": "Emil Bibire",
+        "team": "Sant&#039;Egidio Racing Team",
+        "grid": 2,
+        "gap": "+59.484",
         "pit": 1
       },
       {
         "pos": 4,
-        "driver": "Filomeno Continisio",
-        "team": "Vortex GP",
-        "grid": 4,
-        "gap": "+221.831",
-        "pit": 1
+        "driver": "Hallgeir Olafsson",
+        "team": "Oxan",
+        "grid": 6,
+        "gap": "+83.093",
+        "pit": 3
       },
       {
         "pos": 5,
-        "driver": "Cameron Youngmay",
-        "team": "Los piojos racing",
-        "grid": 7,
-        "gap": null,
-        "pit": 1
+        "driver": "Fadey Karpol",
+        "team": "Super DiGia Automobilies",
+        "grid": 4,
+        "gap": "+109.831",
+        "pit": 2
       },
       {
         "pos": 6,
-        "driver": "Kwada Matlou",
-        "team": "Los piojos racing",
+        "driver": "Karim Sancio",
+        "team": "fabietto team racing",
+        "grid": 5,
+        "gap": "+146.038",
+        "pit": 1
+      },
+      {
+        "pos": 7,
+        "driver": "Tasyo Laxina",
+        "team": "Oxan",
+        "grid": 8,
+        "gap": "+152.375",
+        "pit": 2
+      },
+      {
+        "pos": 8,
+        "driver": "Jukka Formisto",
+        "team": "Pecam R.T.",
+        "grid": 9,
+        "gap": "+225.401",
+        "pit": 1
+      },
+      {
+        "pos": 9,
+        "driver": "Dragos Buia",
+        "team": "Sant&#039;Egidio Racing Team",
+        "grid": 7,
+        "gap": "+234.685",
+        "pit": 1
+      },
+      {
+        "pos": 10,
+        "driver": "Anna Møller",
+        "team": "Kattegat",
+        "grid": 10,
+        "gap": "+277.308",
+        "pit": 1
+      },
+      {
+        "pos": 11,
+        "driver": "Gualter Freire",
+        "team": "fabietto team racing",
+        "grid": 11,
+        "gap": "+280.455",
+        "pit": 2
+      },
+      {
+        "pos": 12,
+        "driver": "Chico Pugliese",
+        "team": "Bravo Racing Team",
+        "grid": 13,
+        "gap": "+378.689",
+        "pit": 2
+      },
+      {
+        "pos": 13,
+        "driver": "Sven-Olof Fulke",
+        "team": "Bravo Racing Team",
+        "grid": 15,
+        "gap": "+407.014",
+        "pit": 2
+      },
+      {
+        "pos": 14,
+        "driver": "Cristiano Liberato",
+        "team": "Glx Project Team F1",
+        "grid": 17,
+        "gap": "+459.879",
+        "pit": 1
+      },
+      {
+        "pos": 15,
+        "driver": "Romuald Jacquot",
+        "team": "Glx Project Team F1",
+        "grid": 20,
+        "gap": "+471.896",
+        "pit": 1
+      },
+      {
+        "pos": 16,
+        "driver": "Erkka Haatainen",
+        "team": "Leviathan",
+        "grid": 18,
+        "gap": "+541.676",
+        "pit": 1
+      },
+      {
+        "pos": 17,
+        "driver": "Nikica Vaselinoic",
+        "team": "Kattegat",
+        "grid": 14,
+        "gap": null,
+        "pit": 2
+      },
+      {
+        "pos": 18,
+        "driver": "Joel Gutierrez",
+        "team": "Game&#039;s Kingdom",
         "grid": 12,
         "gap": null,
         "pit": 1
       },
       {
-        "pos": 7,
-        "driver": "Dominykas altenis",
-        "team": "sburrevoli",
-        "grid": 11,
-        "gap": null,
-        "pit": 1
-      },
-      {
-        "pos": 8,
-        "driver": "Gari Cook",
-        "team": "kronk",
-        "grid": 6,
-        "gap": null,
-        "pit": 1
-      },
-      {
-        "pos": 9,
-        "driver": "Titus MacLeverty",
-        "team": "FX Evergreen F1 Team",
-        "grid": 5,
-        "gap": null,
-        "pit": 2
-      },
-      {
-        "pos": 10,
-        "driver": "Mladen Starcevic",
-        "team": "FX Evergreen F1 Team",
-        "grid": 8,
-        "gap": null,
-        "pit": 1
-      },
-      {
-        "pos": 11,
-        "driver": "Cosmas Vryzas",
-        "team": "sburrevoli",
-        "grid": 9,
-        "gap": null,
-        "pit": 0
-      },
-      {
-        "pos": 12,
-        "driver": "Gary Mobley",
-        "team": "kronk",
-        "grid": 10,
+        "pos": 19,
+        "driver": "David Abott",
+        "team": "Game&#039;s Kingdom",
+        "grid": 16,
         "gap": null,
         "pit": 0
       }
     ],
-    "mine": [
-      {
-        "pos": 1,
-        "driver": "Anders Malmstrom",
-        "team": "Bronte Racing Team",
-        "grid": 1,
-        "gap": "101:08:762",
-        "pit": 1
-      },
-      {
-        "pos": 2,
-        "driver": "Luis Poppmeier",
-        "team": "Bronte Racing Team",
-        "grid": 2,
-        "gap": "+26.810",
-        "pit": 2
-      }
-    ]
+    "mine": []
   },
   "nextSetup": {
     "race": {
-      "name": "Botown",
-      "track": "Fryderyk Autodrome",
-      "laps": 51,
-      "date": "2026-12-08 18:00:00",
-      "curve": 1,
-      "disl": 2,
-      "meteoQuali": "sole",
-      "meteoGara": "sole",
-      "meteoQualiVal": 0,
-      "meteoGaraVal": 0
+      "name": "Toscana",
+      "track": "Pecam R.T. Autodrome",
+      "laps": 59,
+      "date": "2026-12-20 18:00:00",
+      "curve": 30,
+      "disl": 45,
+      "meteoQuali": "pioggia",
+      "meteoGara": "pioggia lieve",
+      "meteoQualiVal": 400,
+      "meteoGaraVal": 200
     },
     "drivers": [
       {
