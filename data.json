@@ -1,6 +1,6 @@
 {
-  "stamp": 1797310401585,
-  "pushedAt": 1797310401585,
+  "stamp": 1797423421827,
+  "pushedAt": 1797423421827,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -34,13 +34,13 @@
       "sal": 3411,
       "brake": 11,
       "gear": 6,
-      "accel": 5,
+      "accel": 6,
       "traj": 5
     },
     {
       "name": "Johannes Dirksdr",
       "age": 20,
-      "exp": 7,
+      "exp": 8,
       "cour": 4,
       "judg": 1,
       "cool": 3,
@@ -48,7 +48,7 @@
       "sal": 3816,
       "brake": 10,
       "gear": 7,
-      "accel": 4,
+      "accel": 5,
       "traj": 3
     }
   ],
@@ -57,7 +57,7 @@
     "iTv": 0,
     "iPub": 0,
     "iPrize": 0,
-    "iMerch": 12208,
+    "iMerch": 15914,
     "eDrv": 10741,
     "eEng": 45000,
     "eRes": 1000,
@@ -376,10 +376,10 @@
       "date": "2026-12-20 18:00:00",
       "curve": 30,
       "disl": 45,
-      "meteoQuali": "pioggia",
-      "meteoGara": "pioggia lieve",
-      "meteoQualiVal": 400,
-      "meteoGaraVal": 200
+      "meteoQuali": "sole",
+      "meteoGara": "sole",
+      "meteoQualiVal": 0,
+      "meteoGaraVal": 0
     },
     "drivers": [
       {
@@ -396,7 +396,7 @@
         "inputs": {
           "frenata": 116,
           "cambio": 63,
-          "accelerazione": 53,
+          "accelerazione": 63,
           "traiettorie": 53
         }
       },
@@ -405,7 +405,7 @@
         "inputs": {
           "frenata": 105,
           "cambio": 74,
-          "accelerazione": 42,
+          "accelerazione": 53,
           "traiettorie": 32
         }
       }
