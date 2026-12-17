@@ -1,11 +1,11 @@
 {
-  "stamp": 1797423421827,
-  "pushedAt": 1797423421827,
+  "stamp": 1797499995635,
+  "pushedAt": 1797499995635,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
-    "cash": 1000514,
-    "bank": 2458481,
+    "cash": 1042768,
+    "bank": 2519943,
     "avail": -73218
   },
   "drivers": [
@@ -53,15 +53,15 @@
     }
   ],
   "budget": {
-    "iSpon": 99371,
+    "iSpon": 51890,
     "iTv": 0,
     "iPub": 0,
     "iPrize": 0,
-    "iMerch": 15914,
+    "iMerch": 0,
     "eDrv": 10741,
     "eEng": 45000,
     "eRes": 1000,
-    "eOth": 19000
+    "eOth": 11000
   },
   "labs": [
     [
