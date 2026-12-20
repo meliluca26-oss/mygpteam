@@ -1,6 +1,6 @@
 {
-  "stamp": 1797655899607,
-  "pushedAt": 1797655899607,
+  "stamp": 1797794003514,
+  "pushedAt": 1797794003514,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -54,10 +54,10 @@
   ],
   "budget": {
     "iSpon": 107144,
-    "iTv": 0,
+    "iTv": 109019,
     "iPub": 0,
-    "iPrize": 0,
-    "iMerch": 6123,
+    "iPrize": 2000,
+    "iMerch": 9264,
     "eDrv": 10741,
     "eEng": 45000,
     "eRes": 1000,
@@ -370,16 +370,16 @@
   },
   "nextSetup": {
     "race": {
-      "name": "Toscana",
-      "track": "Pecam R.T. Autodrome",
-      "laps": 59,
-      "date": "2026-12-20 18:00:00",
-      "curve": 30,
-      "disl": 45,
-      "meteoQuali": "sole",
-      "meteoGara": "sole",
-      "meteoQualiVal": 0,
-      "meteoGaraVal": 0
+      "name": "GP MONEGLIA",
+      "track": "GP MONEGLIA",
+      "laps": 61,
+      "date": "2026-12-27 18:00:00",
+      "curve": 80,
+      "disl": 80,
+      "meteoQuali": "pioggia lieve",
+      "meteoGara": "pioggia",
+      "meteoQualiVal": 200,
+      "meteoGaraVal": 400
     },
     "drivers": [
       {
