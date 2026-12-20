@@ -1,6 +1,6 @@
 {
-  "stamp": 1797794003514,
-  "pushedAt": 1797794003514,
+  "stamp": 1797808735249,
+  "pushedAt": 1797808735249,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -199,174 +199,151 @@
     }
   ],
   "lastRace": {
-    "id": "1485397",
-    "name": "Marlboro",
-    "track": "autodromo oxan",
-    "laps": 58,
-    "date": "2026-11-29 18:00:00",
+    "id": "1496243",
+    "name": "Toscana",
+    "track": "Pecam R.T. Autodrome",
+    "laps": 59,
+    "date": "2026-12-20 18:00:00",
     "winner": {
-      "driver": "Frantiska Bartos",
-      "time": "101:46:526"
+      "driver": "Pande Sihombing",
+      "time": "89:25:383"
     },
     "bestLap": {
-      "driver": "Frantiska Bartos",
-      "time": "1:43:950"
+      "driver": "Pande Sihombing",
+      "time": "1:30:225"
     },
     "classification": [
       {
         "pos": 1,
-        "driver": "Frantiska Bartos",
-        "team": "Super DiGia Automobilies",
-        "grid": 1,
-        "gap": "101:46:526",
-        "pit": 2
-      },
-      {
-        "pos": 2,
         "driver": "Pande Sihombing",
         "team": "Pecam R.T.",
-        "grid": 3,
-        "gap": "+19.882",
+        "grid": 1,
+        "gap": "89:25:383",
         "pit": 1
       },
       {
-        "pos": 3,
+        "pos": 2,
         "driver": "Emil Bibire",
         "team": "Sant&#039;Egidio Racing Team",
+        "grid": 3,
+        "gap": "+128.529",
+        "pit": 2
+      },
+      {
+        "pos": 3,
+        "driver": "Jukka Formisto",
+        "team": "Pecam R.T.",
         "grid": 2,
-        "gap": "+59.484",
+        "gap": "+130.134",
         "pit": 1
       },
       {
         "pos": 4,
-        "driver": "Hallgeir Olafsson",
+        "driver": "Tasyo Laxina",
         "team": "Oxan",
         "grid": 6,
-        "gap": "+83.093",
-        "pit": 3
+        "gap": "+180.031",
+        "pit": 1
       },
       {
         "pos": 5,
-        "driver": "Fadey Karpol",
-        "team": "Super DiGia Automobilies",
-        "grid": 4,
-        "gap": "+109.831",
+        "driver": "Mihovil Delibasic",
+        "team": "Ztl",
+        "grid": 5,
+        "gap": "+213.565",
         "pit": 2
       },
       {
         "pos": 6,
-        "driver": "Karim Sancio",
-        "team": "fabietto team racing",
-        "grid": 5,
-        "gap": "+146.038",
+        "driver": "Dragos Buia",
+        "team": "Sant&#039;Egidio Racing Team",
+        "grid": 9,
+        "gap": "+221.539",
         "pit": 1
       },
       {
         "pos": 7,
-        "driver": "Tasyo Laxina",
-        "team": "Oxan",
-        "grid": 8,
-        "gap": "+152.375",
-        "pit": 2
+        "driver": "Johannes Dirksdr",
+        "team": "Bronte Racing Team",
+        "grid": 11,
+        "gap": "+301.267",
+        "pit": 1
       },
       {
         "pos": 8,
-        "driver": "Jukka Formisto",
-        "team": "Pecam R.T.",
-        "grid": 9,
-        "gap": "+225.401",
+        "driver": "Luis Poppmeier",
+        "team": "Bronte Racing Team",
+        "grid": 12,
+        "gap": "+313.245",
         "pit": 1
       },
       {
         "pos": 9,
-        "driver": "Dragos Buia",
-        "team": "Sant&#039;Egidio Racing Team",
-        "grid": 7,
-        "gap": "+234.685",
+        "driver": "Chitraksh Chengelpet",
+        "team": "f1-moneglia2024",
+        "grid": 13,
+        "gap": "+432.360",
         "pit": 1
       },
       {
         "pos": 10,
-        "driver": "Anna Møller",
-        "team": "Kattegat",
-        "grid": 10,
-        "gap": "+277.308",
-        "pit": 1
+        "driver": "Quim Gomes",
+        "team": "Ztl",
+        "grid": 4,
+        "gap": null,
+        "pit": 2
       },
       {
         "pos": 11,
-        "driver": "Gualter Freire",
-        "team": "fabietto team racing",
-        "grid": 11,
-        "gap": "+280.455",
-        "pit": 2
+        "driver": "Giovanni Tiang",
+        "team": "f1-moneglia2024",
+        "grid": 14,
+        "gap": null,
+        "pit": 1
       },
       {
         "pos": 12,
-        "driver": "Chico Pugliese",
-        "team": "Bravo Racing Team",
-        "grid": 13,
-        "gap": "+378.689",
-        "pit": 2
+        "driver": "Gualter Freire",
+        "team": "fabietto team racing",
+        "grid": 7,
+        "gap": null,
+        "pit": 1
       },
       {
         "pos": 13,
-        "driver": "Sven-Olof Fulke",
-        "team": "Bravo Racing Team",
-        "grid": 15,
-        "gap": "+407.014",
-        "pit": 2
+        "driver": "Jure Slavkovic",
+        "team": "Oxan",
+        "grid": 8,
+        "gap": null,
+        "pit": 0
       },
       {
         "pos": 14,
-        "driver": "Cristiano Liberato",
-        "team": "Glx Project Team F1",
-        "grid": 17,
-        "gap": "+459.879",
-        "pit": 1
-      },
-      {
-        "pos": 15,
-        "driver": "Romuald Jacquot",
-        "team": "Glx Project Team F1",
-        "grid": 20,
-        "gap": "+471.896",
-        "pit": 1
-      },
-      {
-        "pos": 16,
-        "driver": "Erkka Haatainen",
-        "team": "Leviathan",
-        "grid": 18,
-        "gap": "+541.676",
-        "pit": 1
-      },
-      {
-        "pos": 17,
-        "driver": "Nikica Vaselinoic",
-        "team": "Kattegat",
-        "grid": 14,
-        "gap": null,
-        "pit": 2
-      },
-      {
-        "pos": 18,
-        "driver": "Joel Gutierrez",
-        "team": "Game&#039;s Kingdom",
-        "grid": 12,
-        "gap": null,
-        "pit": 1
-      },
-      {
-        "pos": 19,
-        "driver": "David Abott",
-        "team": "Game&#039;s Kingdom",
-        "grid": 16,
+        "driver": "Karim Sancio",
+        "team": "fabietto team racing",
+        "grid": 10,
         "gap": null,
         "pit": 0
       }
     ],
-    "mine": []
+    "mine": [
+      {
+        "pos": 7,
+        "driver": "Johannes Dirksdr",
+        "team": "Bronte Racing Team",
+        "grid": 11,
+        "gap": "+301.267",
+        "pit": 1
+      },
+      {
+        "pos": 8,
+        "driver": "Luis Poppmeier",
+        "team": "Bronte Racing Team",
+        "grid": 12,
+        "gap": "+313.245",
+        "pit": 1
+      }
+    ]
   },
   "nextSetup": {
     "race": {
