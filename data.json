@@ -1,6 +1,6 @@
 {
-  "stamp": 1797911167711,
-  "pushedAt": 1797911167711,
+  "stamp": 1798009265812,
+  "pushedAt": 1798009265812,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -33,7 +33,7 @@
       "con": 2,
       "sal": 3411,
       "brake": 11,
-      "gear": 6,
+      "gear": 7,
       "accel": 6,
       "traj": 5
     },
@@ -47,7 +47,7 @@
       "con": 1,
       "sal": 3816,
       "brake": 10,
-      "gear": 7,
+      "gear": 8,
       "accel": 5,
       "traj": 3
     }
@@ -57,7 +57,7 @@
     "iTv": 109019,
     "iPub": 0,
     "iPrize": 2000,
-    "iMerch": 15411,
+    "iMerch": 18444,
     "eDrv": 10741,
     "eEng": 45000,
     "eRes": 1000,
@@ -353,10 +353,10 @@
       "date": "2026-12-27 18:00:00",
       "curve": 80,
       "disl": 80,
-      "meteoQuali": "pioggia lieve",
-      "meteoGara": "pioggia",
-      "meteoQualiVal": 200,
-      "meteoGaraVal": 400
+      "meteoQuali": "sole",
+      "meteoGara": "sole",
+      "meteoQualiVal": 0,
+      "meteoGaraVal": 0
     },
     "drivers": [
       {
@@ -372,7 +372,7 @@
         "name": "Luis Poppmeier",
         "inputs": {
           "frenata": 116,
-          "cambio": 63,
+          "cambio": 74,
           "accelerazione": 63,
           "traiettorie": 53
         }
@@ -381,7 +381,7 @@
         "name": "Johannes Dirksdr",
         "inputs": {
           "frenata": 105,
-          "cambio": 74,
+          "cambio": 84,
           "accelerazione": 53,
           "traiettorie": 32
         }
