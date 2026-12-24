@@ -1,11 +1,11 @@
 {
-  "stamp": 1798009265812,
-  "pushedAt": 1798009265812,
+  "stamp": 1798106566084,
+  "pushedAt": 1798106566084,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
-    "cash": 1042768,
-    "bank": 2519943,
+    "cash": 1011485,
+    "bank": 2582942,
     "avail": -73218
   },
   "drivers": [
@@ -25,7 +25,7 @@
     },
     {
       "name": "Luis Poppmeier",
-      "age": 20,
+      "age": 21,
       "exp": 9,
       "cour": 4,
       "judg": 2,
@@ -53,15 +53,15 @@
     }
   ],
   "budget": {
-    "iSpon": 107144,
-    "iTv": 109019,
+    "iSpon": 116710,
+    "iTv": 0,
     "iPub": 0,
-    "iPrize": 2000,
-    "iMerch": 18444,
-    "eDrv": 10741,
+    "iPrize": 0,
+    "iMerch": 0,
+    "eDrv": 5370,
     "eEng": 45000,
     "eRes": 1000,
-    "eOth": 18300
+    "eOth": 11000
   },
   "labs": [
     [
@@ -144,7 +144,7 @@
     }
   ],
   "staff": {
-    "lavoroGruppo": "livello 15",
+    "lavoroGruppo": "livello 16",
     "meccanici": 10,
     "tecnici": 10,
     "pubblicitari": 14,
