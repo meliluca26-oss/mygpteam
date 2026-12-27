@@ -1,6 +1,6 @@
 {
-  "stamp": 1798354735451,
-  "pushedAt": 1798354735451,
+  "stamp": 1798400037249,
+  "pushedAt": 1798400037249,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -54,7 +54,7 @@
   ],
   "budget": {
     "iSpon": 116710,
-    "iTv": 0,
+    "iTv": 113526,
     "iPub": 0,
     "iPrize": 0,
     "iMerch": 9591,
@@ -347,15 +347,15 @@
   },
   "nextSetup": {
     "race": {
-      "name": "GP MONEGLIA",
-      "track": "GP MONEGLIA",
-      "laps": 61,
-      "date": "2026-12-27 18:00:00",
-      "curve": 80,
-      "disl": 80,
-      "meteoQuali": "sole",
+      "name": "Botown",
+      "track": "fabietto team racing Autodromo",
+      "laps": 53,
+      "date": "2027-01-03 18:00:00",
+      "curve": 79,
+      "disl": 46,
+      "meteoQuali": "pioggia",
       "meteoGara": "sole",
-      "meteoQualiVal": 0,
+      "meteoQualiVal": 400,
       "meteoGaraVal": 0
     },
     "drivers": [
