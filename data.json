@@ -1,6 +1,6 @@
 {
-  "stamp": 1798610152386,
-  "pushedAt": 1798610152386,
+  "stamp": 1798639211566,
+  "pushedAt": 1798639211566,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -26,7 +26,7 @@
     {
       "name": "Luis Poppmeier",
       "age": 21,
-      "exp": 9,
+      "exp": 10,
       "cour": 4,
       "judg": 2,
       "cool": 0,
@@ -35,7 +35,7 @@
       "brake": 11,
       "gear": 7,
       "accel": 6,
-      "traj": 5
+      "traj": 6
     },
     {
       "name": "Johannes Dirksdr",
@@ -353,9 +353,9 @@
       "date": "2027-01-03 18:00:00",
       "curve": 79,
       "disl": 46,
-      "meteoQuali": "pioggia",
+      "meteoQuali": "sole",
       "meteoGara": "sole",
-      "meteoQualiVal": 400,
+      "meteoQualiVal": 0,
       "meteoGaraVal": 0
     },
     "drivers": [
@@ -374,7 +374,7 @@
           "frenata": 116,
           "cambio": 74,
           "accelerazione": 63,
-          "traiettorie": 53
+          "traiettorie": 63
         }
       },
       {
