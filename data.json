@@ -1,6 +1,6 @@
 {
-  "stamp": 1798859763815,
-  "pushedAt": 1798859763815,
+  "stamp": 1798888542802,
+  "pushedAt": 1798888542802,
   "team": {
     "name": "Bronte Racing Team",
     "formula": "F4",
@@ -61,7 +61,7 @@
     "eDrv": 5370,
     "eEng": 45000,
     "eRes": 1000,
-    "eOth": 11000
+    "eOth": 19000
   },
   "labs": [
     [
